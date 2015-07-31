@@ -6,31 +6,31 @@ Client-Side Technologies
 
 ***
 
-* • HTML 5 & CSS
-* • Modernizer & LESS
-* • Media Queries
-* • Responsive Design
-* • Angular JS
-* • Toastr JS
-* • JQuery
-* • QUnit JS
-* • JQuery.MockJSON
-* • Change Tracking
-* • And many out of the box things 
+* HTML 5 & CSS
+* Modernizer & LESS
+* Media Queries
+* Responsive Design
+* Angular JS
+* Toastr JS
+* JQuery
+* QUnit JS
+* JQuery.MockJSON
+* Change Tracking
+* And many out of the box things 
 
 Server Side Technologies
 
 ***
-* • SQL Server
-* • Entity Framework – Code First Approach
-* • Repository Pattern
-* • Unit of Work Pattern
-* • Web API
-* • JSON & AJAX
-* • NuGet
-* • Ninject IOC
-* • Bundling & Minification
-* • POCO Models 
+* SQL Server
+* Entity Framework – Code First Approach
+* Repository Pattern
+* Unit of Work Pattern
+* Web API
+* JSON & AJAX
+* NuGet
+* Ninject IOC
+* Bundling & Minification
+* POCO Models 
 
 ## Application Live Demo :- [Movie Review](http://moviereview.rahulsahay.com/#/)
 
